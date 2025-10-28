@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'inter';
+    position: relative;
+    padding: 60px;
+    background-color: black;
+}
+
+.box1 {
+    background-color: #235390;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+select {
+    background-color: #235390;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+label {
+    color: white;
+}
+
+.img1 {
+    background-color: #235390;
+}
+
+.box2 {
+    position: absolute;
+    width: 1440px;
+    top: 270px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.child1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.child1 h2 {
+    color: white;
+    width: 500px;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 29px;
+}
+
+.btn1 {
+    width: 270px;
+    height: 39px;
+    margin: auto;
+    background-color: #58cc02;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    color: white;
+    font-size: 11px;
+    box-shadow: 0px 3px 0px #58a700;
+}
+
+.btn2 {
+    width: 270px;
+    height: 39px;
+    margin: auto;
+    background-color: #235390;
+    border: 3px solid #042c60;
+    border-radius: 10px;
+    color: white;
+    font-size: 11px;
+    box-shadow: 0px 2px 0px #042c60;
+}
+
+.box3 {
+    background-color: #0a4a82;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    align-items: center;
+}
+
+.box3 a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.box4 {
+    padding: 10px 170px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+.box4 a {
+    color: #1cb0f6;
+    text-decoration: none;
+}
+
+.child2 {
+    width: 1065px;
+    height: 225px;
+    align-items: center;
+    display: flex;
+    gap: 50px;
+    margin: auto;
+    margin: 10px 0px;
+}
+
+.childparent {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.childparent p {
+    width: 750px;
+    opacity: 0.6;
+}
+
+.child3 {
+    display: flex;
+    flex-direction: column;
+    gap: 54px;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin: 10px 0px;
+    width: 1065px;
+    padding: 40px 0px 60px 0px;
+    position: relative;
+}
+
+.child3 p{
+    font-size: 13px;
+    opacity: 0.6;
+}
+
+.childparent2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.childparent2 p {
+    width: 200px;
+}
+
+.childparent2 .image1 {
+    position: absolute;
+    top: 110px;
+    left: 30px;
+}
+
+.childparent2 .image2 {
+    position: absolute;
+    top: 110px;
+    right: 310px;
+}
+
+.childparent2 .image4 {
+    position: absolute;
+    top: 230px;
+    right: 310px;
+}
+
+.childparent3 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.childparent3 p {
+    width: 275px;
+}
+
+.childparent3 .image3{
+    position: absolute;
+    top: 230px;
+    left: 30px;
+}
+
+.cp {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.part {
+    width: 1065px;
+    display: flex;
+    justify-content: end;
+    gap: 120px;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.child4 {
+    width: 1065px;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    margin: auto;
+    padding: 0px 40px;
+}
+
+.child4 p {
+    width: 610px;
+    opacity: 0.6;
+}
+
+.childparent4 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.child5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    width: 1065px;
+    height: 295px;
+    margin: 10px 0px 20px 0px;
+}
+
+.child5 p{
+    width: 640px;
+    opacity: 0.6;
+}
+.child5 button{
+    display: flex;
+    justify-content: center ;
+    gap: 13px;
+    text-align: start;
+    align-items: center;
+    padding: 10px 20px;
+    height: 60px;
+    width: 192px;
+    border-radius: 13px;
+    background-color: #fff;
+    border: 2px solid #e5e5e5;
+    box-shadow: 0px 2px #e5e5e5;
+}
+
+.child5 button p{
+    font-size: 10px;
+    width: 80px;
+}
+
+.child5 button h5{
+    opacity: 0.6;
+}
+
+.child5 button div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.childparent5{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btncont {
+    display: flex;
+    gap: 30px;
+}
+
+.child6 {
+    height: 242px;
+    width: 1065px;
+    margin: 10px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 0px 70px;
+}
+
+.child6 p {
+    width: 630px;
+}
+
+.child6 div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.child7 {
+    width: 1065px;
+    height: 252px;
+    margin: 10px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.child7 p {
+    width: 630px;
+}
+
+.child7 div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.child8 {
+    width: 1065px;
+    height: 244px;
+    margin: 10px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.child8 p {
+    width: 630px;
+}
+
+.child8 div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box5 {
+    height: 980px;
+    width: 1400px;
+    background-color: #235390;
+    position: relative;
+    color: white;
+    background-image: url(../photo/bg-particles.svg);
+}
+
+.box5 a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.6;
+}
+
+.container1 {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    align-items: center;
+    color: white;
+    padding: 80px;
+}
+
+.container1 button{
+    background-color: #58cc02;
+    box-shadow: 0px 3px #58a700;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    height: 35px;
+    width: 120px;
+    font-size: 10px;
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px;
+}
+
+.container2 div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ptag a {
+    opacity: 0.6;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.gold {
+    margin-top: 15px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+    padding: 140px 0px 0px 215px;
+}
+
+.menu div {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.6;
+    font-size: 14px;
+}
